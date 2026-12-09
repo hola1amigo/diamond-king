@@ -27,11 +27,13 @@
 | :---: | :---: |
 | <img src="docs/screenshots/friends-home-mobile.jpg" alt="手机游戏首页" width="260"> | <img src="docs/screenshots/friends-roster-mobile.jpg" alt="房主勾选三名机器人，五席已满" width="260"> |
 
-### 真人剧集中的苣屋
+### 方片 K · 天平对局
 
-<a href="https://www.netflix.com/tudum/galleries/gallery-alice-in-borderland-s2-announcement"><img src="https://dnm.nflximg.net/api/v6/a01MIaQTUgSJoLaS_OCn68Eg3hU/AAAAQf9yBXOKKgGuQ3PcMkOxyO05WMQRvyN_2_YzHGS_giagSI2Zj1QEP6VjjUGGH1zqPttWvy-1kIknony08TXk548-w3nwp53v--bwoQttfcfVHG5okLowwZYo3Pr6IJeFAAeEFYbP1zmPA9UV6-BD33Alpro.jpg?r=725" alt="村上虹郎饰演的苣屋骏太郎" width="520"></a>
+[![苣屋坐在方片 K 天平游戏的参赛席上](https://image.idntimes.com/post/20250902/chishiya_wondering_why_the_king_of_diamonds_joined_the_beach-cropped_6bdc0fde-0e41-4552-b79c-702957534f8f.jpg)](https://www.idntimes.com/hype/entertainment/permainan-yang-pernah-dimainkan-chishiya-dalam-alice-in-borderland-c1c2-01-p9lb7-4xs6yx)
 
-苣屋骏太郎（村上虹郎 饰），《弥留之国的爱丽丝》第二季。摄影 Kumiko Tsuchiya。剧照由官方图集提供，不属于本仓库的 MIT 代码许可。[Netflix Tudum 图集 · 第 7 张](https://www.netflix.com/tudum/galleries/gallery-alice-in-borderland-s2-announcement)
+第二季第 6 集，苣屋与九头龙同桌选数。每个人都知道平均数要乘以 0.8，难的是猜到对手会算到哪一步。
+
+剧集画面出自 Netflix《弥留之国的爱丽丝》，不适用本仓库的 MIT 代码许可。[场景出处 · IDN Times「Balance Scale」](https://www.idntimes.com/hype/entertainment/permainan-yang-pernah-dimainkan-chishiya-dalam-alice-in-borderland-c1c2-01-p9lb7-4xs6yx)
 
 ## 本地快速开始
 
