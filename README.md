@@ -2,6 +2,12 @@
 
 五人数字心理博弈网页游戏，灵感来自《弥留之国的爱丽丝》。私密选数、限时决策、逐层追加规则，由服务器自动计分，无需裁判。
 
+[自行部署](docs/DEPLOYMENT.md) · [玩法说明](方片K/README.md)
+
+![五人回合结算，平均数 30，目标值 24，4 号玩家胜出](docs/screenshots/score-desktop.jpg)
+
+**为什么选 20 的人赢了？** 这一轮，五人分别选了 5、10、15、20 和 100。平均数是 30，乘以 0.8 得到目标值 24。4 号的 20 离它最近。（流程演示实机截图）
+
 **1～5 名真人 · 策略机器人补位 · 手机浏览器可玩 · Node.js 22 · 代码 MIT**
 
 本仓库提供自行部署的源码，不提供共享的公共游戏服务器。**一位组织者部署一次，朋友打开他的同一个网址即可一起玩**，不需要每位玩家租服务器。各部署的房间、积分和玩家身份互不相通，也不会连接到作者的服务器。
@@ -16,6 +22,16 @@
 | 流程演示 | 预设淘汰，快速查看结算、追加规则和结束播报 |
 
 机器人根据本局公开历史和积分进行不同深度的预测，不读取本轮私密输入，不需要大模型 API。流程演示使用预设结果，与正式挑战不同。
+
+| 手机端入口 | 好友房 · 两位朋友搭配三名机器人 |
+| :---: | :---: |
+| <img src="docs/screenshots/friends-home-mobile.jpg" alt="手机游戏首页" width="260"> | <img src="docs/screenshots/friends-roster-mobile.jpg" alt="房主勾选三名机器人，五席已满" width="260"> |
+
+### 真人剧集中的苣屋
+
+<a href="https://www.netflix.com/tudum/galleries/gallery-alice-in-borderland-s2-announcement"><img src="https://dnm.nflximg.net/api/v6/a01MIaQTUgSJoLaS_OCn68Eg3hU/AAAAQf9yBXOKKgGuQ3PcMkOxyO05WMQRvyN_2_YzHGS_giagSI2Zj1QEP6VjjUGGH1zqPttWvy-1kIknony08TXk548-w3nwp53v--bwoQttfcfVHG5okLowwZYo3Pr6IJeFAAeEFYbP1zmPA9UV6-BD33Alpro.jpg?r=725" alt="村上虹郎饰演的苣屋骏太郎" width="520"></a>
+
+苣屋骏太郎（村上虹郎 饰），《弥留之国的爱丽丝》第二季。摄影 Kumiko Tsuchiya。剧照由官方图集提供，不属于本仓库的 MIT 代码许可。[Netflix Tudum 图集 · 第 7 张](https://www.netflix.com/tudum/galleries/gallery-alice-in-borderland-s2-announcement)
 
 ## 本地快速开始
 
